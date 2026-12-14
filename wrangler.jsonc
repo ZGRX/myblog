@@ -1,0 +1,9 @@
+// Cloudflare Workers 配置：把 Hugo 生成的 public/ 当作静态网站发布
+{
+  "name": "myblog",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

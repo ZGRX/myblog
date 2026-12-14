@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://myblog.z1796962310.workers.dev/'
 locale = 'zh-cn'
 defaultContentLanguage = 'zh'
 title = '苦杏仁味的情书'
@@ -12,8 +12,8 @@ theme = 'PaperMod'
   ShowReadingTime = true     # 显示阅读时长
   ShowToc = true             # 文章显示目录
   [params.homeInfoParams]
-    Title = '你好 👋'
-    Content = '这里写一两句自我介绍'
+    Title = 'Hi there 👋,this is a place where I share things with the world.'
+    Content = ''
 
 [[menu.main]]
   name = '归档'
