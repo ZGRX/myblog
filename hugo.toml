@@ -1,4 +1,26 @@
 baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'My New Hugo Project'
-theme = "PaperMod"
+locale = 'zh-cn'
+defaultContentLanguage = 'zh'
+title = '苦杏仁味的情书'
+theme = 'PaperMod'
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[params]
+  defaultTheme = 'auto'      # 跟随系统切换亮色/暗色
+  ShowReadingTime = true     # 显示阅读时长
+  ShowToc = true             # 文章显示目录
+  [params.homeInfoParams]
+    Title = '你好 👋'
+    Content = '这里写一两句自我介绍'
+
+[[menu.main]]
+  name = '归档'
+  url = '/archives/'
+  weight = 1
+
+[[menu.main]]
+  name = '搜索'
+  url = '/search/'
+  weight = 2
